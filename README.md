@@ -27,7 +27,7 @@
 | **Nokia X** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: Emmc on my phone died |
 | **Samsung Galaxy Y Duos GT-S6102** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: My phone turned out to be flooded and there is no point in restoring and replacing the matrix. |
 | **ZTE Blade AF3/A5** | 🟢 `RELEASED` | [Download](https://github.com/papiha-projects/PapihaOS/releases#release-release-1.0.1-zte-af3) | 1.0.1 | Port from Ark Benefit S451 (AOSP) |
-| **ZTE Blade A3** | 🟡 `PLANNED` | — | — | ZTE_CN_QB18D_P172R12V1.0.0B09/AOSP |
+| **ZTE Blade A3** | 🟠 `IN PROGRESS` | — | — | ZTE_CN_QB18D_P172R12V1.0.0B09/AOSP |
 | **ZTE Blade A5 PRO** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: The eMMC memory or processor on my phone is dead. |
 | **Micromax D303** | 🟡 `PLANNED` | — | — | SW_V11_HW_V1.0_22052015 |
 | **Micromax D200** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The charging port on my phone died. Firmware development has been temporarily paused and will resume after the port is replaced. |
@@ -38,7 +38,7 @@
 | **Fly IQ239** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The touchscreen and battery on my phone died. Firmware development will continue after the touchscreen and battery is replaced. |
 | **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | — | — | 4030D_140814 |
 | **Eltex NV-501 (PapihaOS Console Mod)** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: Locked operator bootloader with security signatures blocks any local update files. Completely bypassed over the air via ADB console. |
-| **Fly IQ449** | 🟠 `IN PROGRESS` | — | — | SW21 |
+| **Fly IQ449** | 🟡 `PLANNED` | — | — | SW21 |
 | **Fly IQ430** | 🟡 `PLANNED` | — | — | — |
 | **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | — |
 | **Ctyon CT07** | 🟡 `PLANNED` | — | — | — |
