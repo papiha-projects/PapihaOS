@@ -40,6 +40,8 @@
 | **Eltex NV-501 (PapihaOS Console Mod)** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: Locked operator bootloader with security signatures blocks any local update files. Completely bypassed over the air via ADB console. |
 | **Fly IQ449** | 🟡 `PLANNED` | — | — | — |
 | **Fly IQ430** | 🟡 `PLANNED` | — | — | — |
+| **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | — |
+| **Ctyon CT07** | 🟡 `PLANNED` | — | — | — |
 
 ---
 
