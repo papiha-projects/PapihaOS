@@ -38,7 +38,7 @@
 | **Fly IQ239** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The touchscreen and battery on my phone died. Firmware development will continue after the touchscreen and battery is replaced. |
 | **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | — | — | 4030D_140814 |
 | **Eltex NV-501 (PapihaOS Console Mod)** | 🔴 `CANCELLED` | — | — | Firmware canceled for this reason: Locked operator bootloader with security signatures blocks any local update files. Completely bypassed over the air via ADB console. |
-| **Fly IQ449** | 🟡 `PLANNED` | — | — | — |
+| **Fly IQ449** | 🟠 `IN PROGRESS` | — | — | SW21 |
 | **Fly IQ430** | 🟡 `PLANNED` | — | — | — |
 | **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | — |
 | **Ctyon CT07** | 🟡 `PLANNED` | — | — | — |
