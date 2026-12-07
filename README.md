@@ -32,10 +32,10 @@
 | **Fly IQ239** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The touchscreen and battery on my phone died. Firmware development will continue after the touchscreen and battery is replaced. |
 | **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | — | — | 4030D_140814 |
 | **Fly IQ449** | 🟡 `PLANNED` | — | — | SW21 |
-| **Fly IQ430** | 🟡 `PLANNED` | — | — | — |
-| **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | — |
-| **Ctyon CT07** | 🟡 `PLANNED` | — | — | — |
-| **Digma FIRST XS350 2G** | 🟡 `PLANNED` | — | — | — |
+| **Fly IQ430** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: the battery on my phone has swollen.  Firmware development will continue after the battery is replaced. |
+| **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | WW_epad-user-10.6.2.11 |
+| **Ctyon CT07** | 🟡 `PLANNED` | — | — | CT07-V0.6 |
+| **Digma FIRST XS350 2G** | 🟡 `PLANNED` | — | — | ft3001pm_20161013 |
 
 ---
 
