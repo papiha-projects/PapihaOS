@@ -19,28 +19,36 @@
 
 ## 📱 Текущий арсенал и статус сборок (Device List)
 
-| Device | Status | Download Link | Version | Firmware basis / Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| **Fly IQ431** | 🟠 `IN PROGRESS` | — | — | Active development and testing in progress. |
-| **Alcatel POP C5 5036D** | 🟡 `PLANNED` | — | — | 01008_FT_Light |
-| **ZTE Blade AF3/A5** | 🟢 `RELEASED` | [Download](https://github.com/papiha-projects/PapihaOS/releases#release-release-1.0.1-zte-af3) | 1.0.1 | Port from Ark Benefit S451 (AOSP) |
-| **ZTE Blade A3** | 🟠 `IN PROGRESS` | — | — | ZTE_CN_QB18D_P172R12V1.0.0B09/AOSP |
-| **Micromax D303** | 🟡 `PLANNED` | — | — | SW_V11_HW_V1.0_22052015 |
-| **Micromax D200** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The charging port on my phone died. Firmware development has been temporarily paused and will resume after the port is replaced. |
-| **Lenovo A1000** | 🟢 `RELEASED` | [Download](https://github.com/papiha-projects/PapihaOS/releases#release-v1.0.2-lenovo-a1000) | 1.0.2 (FIX) | AOSP 5.0 |
-| **Micromax Q346** | 🟡 `PLANNED` | — | — | SW_V009_HW_V2.0_20160114 |
-| **Fly IQ239** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: The touchscreen and battery on my phone died. Firmware development will continue after the touchscreen and battery is replaced. |
-| **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | — | — | 4030D_140814 |
-| **Fly IQ449** | 🟡 `PLANNED` | — | — | SW21 |
-| **Fly IQ430** | 🟠 `PAUSED` | — | — | Firmware paused for this reason: the battery on my phone has swollen.  Firmware development will continue after the battery is replaced. |
-| **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | — | — | WW_epad-user-10.6.2.11 |
-| **Ctyon CT07** | 🟡 `PLANNED` | — | — | CT07-V0.6 |
-| **Digma FIRST XS350 2G** | 🟡 `PLANNED` | — | — | ft3001pm_20161013 |
+| Device | Status | PapihaOS Nano | Download Link | Version | Firmware basis / Notes |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| **Fly IQ431** | 🟠 `IN PROGRESS` | ✅ | — | — | Active development and testing in progress. |
+| **Alcatel POP C5 5036D** | 🟡 `PLANNED` | ⬜ | — | — | 01008_FT_Light |
+| **ZTE Blade AF3/A5** | 🟢 `RELEASED` | ⬜ | [Download](https://github.com/papiha-projects/PapihaOS/releases#release-release-1.0.1-zte-af3) | 1.0.1 | Port from Ark Benefit S451 (AOSP) |
+| **ZTE Blade A3** | 🟠 `IN PROGRESS` | ⬜ | — | — | ZTE_CN_QB18D_P172R12V1.0.0B09/AOSP |
+| **Micromax D303** | 🟡 `PLANNED` | ✅ | — | — | SW_V11_HW_V1.0_22052015 |
+| **Micromax D200** | 🟠 `PAUSED` | ✅ | — | — | Firmware paused for this reason: The charging port on my phone died. Firmware development has been temporarily paused and will resume after the port is replaced. |
+| **Lenovo A1000** | 🟢 `RELEASED` | ⬜ | [Download](https://github.com/papiha-projects/PapihaOS/releases#release-v1.0.2-lenovo-a1000) | 1.0.2 (FIX) | AOSP 5.0 |
+| **Micromax Q346** | 🟡 `PLANNED` | ⬜ | — | — | SW_V009_HW_V2.0_20160114 |
+| **Fly IQ239** | 🟠 `PAUSED` | ✅ | — | — | Firmware paused for this reason: The touchscreen and battery on my phone died. Firmware development will continue after the touchscreen and battery is replaced. |
+| **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | ✅ | — | — | 4030D_140814 |
+| **Fly IQ449** | 🟡 `PLANNED` | ✅ | — | — | SW21 |
+| **Fly IQ430** | 🟠 `PAUSED` | ✅ | — | — | Firmware paused for this reason: the battery on my phone has swollen.  Firmware development will continue after the battery is replaced. |
+| **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | ⬜ | — | — | WW_epad-user-10.6.2.11 |
+| **Ctyon CT07** | 🟡 `PLANNED` | ✅ | — | — | CT07-V0.6 |
+| **Digma FIRST XS350 2G** | 🟡 `PLANNED` | ✅ | — | — | ft3001pm_20161013 |
 
 ---
 
-## 🛠️ Критический шаг после установки (Для сборок без SetupWizard)
-При первом запуске Android может временно заблокировать шторку уведомлений и кнопку "Домой". Для исправления выполните эти команды на ПК через ADB-консоль:
+## ⚡ Специальная ветка: PapihaOS Nano
+Для кнопочных телефонов и ультрабюджетных устройств с малым объёмом ОЗУ развивается отдельное ответвление проекта — **[PapihaOS Nano](https://github.com/papiha-projects/PapihaOS-Nano)**:
+* Монолитная оболочка «всё в одном» в строгом чёрно-белом Material-стиле (звонилка, контакты, SMS, аудиоплеер, файловый менеджер и встроенный **OddMarket**).
+* Эксклюзивный встроенный **Java (J2ME)** эмулятор для **Ctyon CT07** с управлением с физических кнопок.
+* Режим **«2 системы в 1» (`Boot Android`)** для мгновенного перехода в облегчённый **AOSP Launcher3**.
+
+---
+
+## 🛠️ Критический шаг после установки (Для сборок без SetupWizard на Android 5.0 Lollipop и новее)
+На устройствах с **Android 5.0 (Lollipop) и выше** при первом запуске без SetupWizard система может временно заблокировать шторку уведомлений и кнопку «Домой» (для Android 2.3–4.4 этот шаг не требуется). Для исправления выполните эти команды на ПК через ADB-консоль:
 
 ```bash
 adb shell settings put global device_provisioned 1
