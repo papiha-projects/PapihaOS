@@ -34,7 +34,7 @@
 | **Fly IQ449** | 🟡 `PLANNED` | ✅ | — | — | SW21 |
 | **Fly IQ430** | 🟠 `PAUSED` | ✅ | — | — | Firmware paused for this reason: the battery on my phone has swollen.  Firmware development will continue after the battery is replaced. |
 | **Asus Transformer Pad TF300TG** | 🟡 `PLANNED` | ⬜ | — | — | WW_epad-user-10.6.2.11 |
-| **Ctyon CT07** | 🟡 `PLANNED` | ✅ | — | — | CT07-V0.6 |
+| **Ctyon CT07** | ➡️ `MOVED TO NANO` | ✅ | — | — | `CT07-V0.6` | **Разработка перенесена в ветку [PapihaOS-Nano](https://github.com/papiha-projects/PapihaOS-Nano)** (специальная сборка с J2ME и управлением под кнопки). |
 | **Digma FIRST XS350 2G** | 🟡 `PLANNED` | ✅ | — | — | ft3001pm_20161013 |
 
 ---
