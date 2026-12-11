@@ -57,4 +57,9 @@ adb shell settings put secure user_setup_complete 1
 После перезагрузки интерфейс и кнопка Домой будут полностью активны!
 
 ---
+
+## Благодарности и вдохновение (Credits)
+* **[TheGammaSqueeze / GammaOS](https://github.com/TheGammaSqueeze/GammaOSNext)** — за вдохновение, философию деблоата и концепцию облегчённых сборок (`Nano`), которые легли в основу архитектуры **PapihaOS**.
+
+---
 *Created by papiha (PapihaOS Team). Built for speed.*
