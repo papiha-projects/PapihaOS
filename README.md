@@ -37,6 +37,7 @@
 | **Huawei Y3 2017 (CRO-U00)** | 🟡 `PLANNED` | ⬜ | — | — | — |
 | **Samsung GT-I9003** | 🟡 `PLANNED` | ⬜ | — | — | — |
 | **Micromax D200** | 🟡 `PLANNED` | ✅ | — | — | — |
+| **MegaFon Login +** | 🟡 `PLANNED` | ⬜ | — | — | — |
 
 ---
 
