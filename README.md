@@ -30,10 +30,9 @@
 | **Micromax Q346** | 🟡 `PLANNED` | ⬜ | — | — | SW_V009_HW_V2.0_20160114 |
 | **Alcatel One Touch S'POP 4030D** | 🟡 `PLANNED` | ✅ | — | — | 4030D_140814 |
 | **Fly IQ449** | 🟡 `PLANNED` | ✅ | — | — | SW21 |
-| **Ctyon CT07** | ➡️ `MOVED TO NANO` | ✅ | — | — | `CT07-V0.6` | **Разработка перенесена в ветку [PapihaOS-Nano](https://github.com/papiha-projects/PapihaOS-Nano)** (специальная сборка с J2ME и управлением под кнопки). |
 | **Digma FIRST XS350 2G** | 🟢 `RELEASED` | ✅ | [Download](https://github.com/papiha-projects/PapihaOS/releases/tag/v1.0-xs350) | 1.0 | AOSP |
 | **Samsung GT-S7262 (Galaxy Star Plus)** | 🟡 `PLANNED` | ✅ | — | — | — |
-| **BQ-5000G Velvet Easy** | 🟡 `PLANNED` | ✅ | — | — | — |
+| **BQ-5000G Velvet Easy** | 🟢 `RELEASED` | ⬜ | [Download](https://github.com/papiha-projects/PapihaOS/releases/tag/v1.0-5000g) | 1.0 | LineageOS 15.1 GSI |
 | **Huawei Y3 2017 (CRO-U00)** | 🟡 `PLANNED` | ⬜ | — | — | — |
 | **Samsung GT-I9003** | 🟡 `PLANNED` | ⬜ | — | — | — |
 | **Micromax D200** | 🟡 `PLANNED` | ✅ | — | — | — |
